@@ -1,0 +1,14 @@
+C:\Users\Hikma_kd50hxb\Downloads\dcit318-assignment2-11116210\InheritanceOverride\bin\Debug\net10.0\Inheritance.exe
+C:\Users\Hikma_kd50hxb\Downloads\dcit318-assignment2-11116210\InheritanceOverride\bin\Debug\net10.0\Inheritance.deps.json
+C:\Users\Hikma_kd50hxb\Downloads\dcit318-assignment2-11116210\InheritanceOverride\bin\Debug\net10.0\Inheritance.runtimeconfig.json
+C:\Users\Hikma_kd50hxb\Downloads\dcit318-assignment2-11116210\InheritanceOverride\bin\Debug\net10.0\Inheritance.dll
+C:\Users\Hikma_kd50hxb\Downloads\dcit318-assignment2-11116210\InheritanceOverride\bin\Debug\net10.0\Inheritance.pdb
+C:\Users\Hikma_kd50hxb\Downloads\dcit318-assignment2-11116210\InheritanceOverride\obj\Debug\net10.0\Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hikma_kd50hxb\Downloads\dcit318-assignment2-11116210\InheritanceOverride\obj\Debug\net10.0\Inheritance.AssemblyInfoInputs.cache
+C:\Users\Hikma_kd50hxb\Downloads\dcit318-assignment2-11116210\InheritanceOverride\obj\Debug\net10.0\Inheritance.AssemblyInfo.cs
+C:\Users\Hikma_kd50hxb\Downloads\dcit318-assignment2-11116210\InheritanceOverride\obj\Debug\net10.0\Inheritance.csproj.CoreCompileInputs.cache
+C:\Users\Hikma_kd50hxb\Downloads\dcit318-assignment2-11116210\InheritanceOverride\obj\Debug\net10.0\Inheritance.dll
+C:\Users\Hikma_kd50hxb\Downloads\dcit318-assignment2-11116210\InheritanceOverride\obj\Debug\net10.0\refint\Inheritance.dll
+C:\Users\Hikma_kd50hxb\Downloads\dcit318-assignment2-11116210\InheritanceOverride\obj\Debug\net10.0\Inheritance.pdb
+C:\Users\Hikma_kd50hxb\Downloads\dcit318-assignment2-11116210\InheritanceOverride\obj\Debug\net10.0\Inheritance.genruntimeconfig.cache
+C:\Users\Hikma_kd50hxb\Downloads\dcit318-assignment2-11116210\InheritanceOverride\obj\Debug\net10.0\ref\Inheritance.dll
